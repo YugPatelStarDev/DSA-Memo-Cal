@@ -1,4 +1,4 @@
-# Memory Calculate - C++ Student Management System
+# Memory Calculate
 
 A simple console-based student management application written in C++. It stores student records in memory and lets you add, display, remove, and search for students using their ID.
 
